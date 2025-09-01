@@ -1,2 +1,3 @@
-Welcome to the BenJohnson wiki!
- My profile mainly consists of research data files to promote and follow open science practices. I hope you find this helpful.
+Welcome to my main GitHub wiki! 
+
+This hub contains various open access materials to promote innovative pedagogy, innovative co-curricular practices, innovation in union and non-profit practices, and open science practices.
