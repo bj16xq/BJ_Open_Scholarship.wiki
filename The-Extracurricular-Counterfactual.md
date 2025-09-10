@@ -34,6 +34,10 @@ _**Educational Impact**_
 
 I theorize that there are three main ways in which students' educational experience would be diminished. First, students would not have as strong of a sense of belonging in the school setting, sustaining less motivation in one’s academic pursuits on average.  Second, students would have less opportunity to reinforce the curriculum (e.g., Physical Education in the case of sports, or the Arts in the case of musicals). Third, students would have less ability to contribute to shaping the educational experience (e.g., student councils), rendering educational institutions less democratic; the curriculum and learning conditions would be lesser quality than they would be in this alternate reality compared to our reality.
 
+Endnote
+
+This counterfactual was created as part of a research project on open co-curricular practices. See more at: https://osf.io/63zq8/
+
 **Reference**
 
 Rémy, D. (n.d.). Debating societies. The Digital Encyclopedia of British Sociability in the Long Eighteenth Century [Online encyclopedia entry].  https://www.digitens.org/en/notices/debating-societies.html 
