@@ -12,4 +12,4 @@ This hub contains various open access materials to promote innovative pedagogy, 
 
 [Postsecondary Student Resources](https://github.com/bj16xq/BenJohnson/wiki/Postsecondary-Student-Resources)
 
-[Union/Nonprofit Resources](https://github.com/bj16xq/BenJohnson/wiki/Union-Nonprofit-Resources)
+[Nonprofit Resources](https://github.com/bj16xq/BenJohnson/wiki/Union-Nonprofit-Resources)
