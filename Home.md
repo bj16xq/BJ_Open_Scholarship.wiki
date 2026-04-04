@@ -1,17 +1,24 @@
 Welcome to the wiki for Ben Johnson’s Open Scholarship repository! 
 
-This repository consists of various open access materials to promote open pedagogy and open research practices.
-For open content in other domains, please see the respective repositories: [co-curricular practices](https://github.com/bj16xq/Open_Co-curricular_Practices) and [labour unions](https://github.com/bj16xq/Open_Labour_Practices).
+## About
+
+**What?** This repository features reusable resources for teaching, studying, research, and knowledge mobilization.
+
+**Who?** The intended users are researchers, teachers, and students, but may be useful to the general public.
+
+**Why?** The purpose of using these resources are to support planning and executing academic responsibilities ranging from teaching, studying, research, and knowledge mobilization.
+
+**How?** Resources on this repository are openly accessible. The expectation is that, should improvements be made, that they be openly shared in a similar manner.
+
+For explanations of each resource, please view the section below.
 
 
-# Open Access Tools:
+## Explanations of Open Access Tools
 
-[K‐12 Educator Resources](https://github.com/bj16xq/BenJohnson/wiki/K%E2%80%9012-Educator-Resources)
+[K‐12 Educator Resources](https://github.com/bj16xq/BJ_Open_Scholarship/wiki/K%E2%80%9012-Educator-Resources)
 
-[K‐12 Student Resources](https://github.com/bj16xq/BenJohnson/wiki/K%E2%80%9012-Student-Resources)
+[K‐12 Student Resources](https://github.com/bj16xq/BJ_Open_Scholarship/wiki/K%E2%80%9012-Student-Resources)
 
-[Postsecondary Educator Resources](https://github.com/bj16xq/BenJohnson/wiki/Postsecondary-Educator-Resources)
+[Postsecondary Educator Resources](https://github.com/bj16xq/BJ_Open_Scholarship/wiki/Postsecondary-Educator-Resources)
 
-[Postsecondary Student Resources](https://github.com/bj16xq/BenJohnson/wiki/Postsecondary-Student-Resources)
-
-[Nonprofit Resources](https://github.com/bj16xq/BenJohnson/wiki/Union-Nonprofit-Resources)
+[Postsecondary Student Resources](https://github.com/bj16xq/BJ_Open_Scholarship/wiki/Postsecondary-Student-Resources)
