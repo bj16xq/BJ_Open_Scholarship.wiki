@@ -13,5 +13,5 @@ The table below outlines notable features of Word Documents and the extent that 
 | Document Protection | Incompatible |
 | Track Changes | Incompatible |
 | Equations | Compatible |
-| Header-Footer |  |
-| Page Numbering |  |
+| Header-Footer | Compatible |
+| Page Numbering | Compatible |
