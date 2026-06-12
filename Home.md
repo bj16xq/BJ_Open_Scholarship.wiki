@@ -2,11 +2,11 @@ Welcome to the wiki for Ben Johnson’s Open Scholarship repository!
 
 ## About
 
-**What?** This repository features reusable resources for teaching, studying, research, and knowledge mobilization.
+**What?** This repository features reusable resources (a.k.a. "open content") for teaching, studying, research, and knowledge mobilization.
 
 **Who?** The intended users are researchers, teachers, and students, but may be useful to the general public.
 
-**Why?** The purpose of using these resources are to support planning and executing academic responsibilities ranging from teaching, studying, research, and knowledge mobilization. Users of these resources may also make their own adjustments that can be openly shared, which enables a cycle of constant improvement that benefits others.
+**Why?** The purpose of using these resources are to support planning and executing academic responsibilities ranging from teaching, studying, research, and knowledge mobilization. Users of these resources may also make their own adjustments that can be openly shared, which enables a cycle of constant improvement that benefits others. For more on open content, see [this blog by David Wiley](https://opencontent.org/definition/).
 
 **How?** Resources on this repository are openly accessible. Previews are available to showcase the resource content without needing to download the file. If users make edits or improvements of the resource, it is expected that the updated resource(s) will be openly shared in a similar manner (see details below).
 
